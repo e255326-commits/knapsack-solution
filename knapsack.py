@@ -53,4 +53,5 @@ for i in range(1 << N):
 print(f"最高値（総価格の最大）: {max_value}")
 print(f"選んだ品物の組み合わせ: {best_combination}")
 print(f"その時の総容量: {sum(items[idx][0] for idx in best_combination)}") 
+#push練習
 
